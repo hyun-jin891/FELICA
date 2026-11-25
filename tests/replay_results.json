@@ -1,0 +1,14 @@
+{
+  "slg_top10_verified": 574,
+  "original_candidate_mappings_verified": 2296,
+  "raw_fisher_verified": 574,
+  "identical_requests": 1148,
+  "agreement": 173,
+  "clusters": 574,
+  "fallback_computed": 543,
+  "candidate_scores_requested": 463,
+  "judgements_requested": 758,
+  "first_matches_fallback": 309,
+  "abstention_fallback": 83,
+  "order_disagreement_fallback": 9
+}
